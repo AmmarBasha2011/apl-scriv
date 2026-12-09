@@ -1,20 +1,20 @@
 {
-  "name": "scriv",
-  "package": "scriv",
-  "version": "1.0.0",
-  "title": "مكتبة scriv — مكتبة scriv للغة APL للغة APL",
-  "description": "مكتبة scriv للغة APL. كلمات عربية للغة APL تلف حزمة scriv.",
-  "entry": "scriv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scriv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scriv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scriv"
+ "name": "scriv",
+ "package": "scriv",
+ "version": "1.0.0",
+ "title": "مكتبة scriv للغة APL",
+ "description": "مكتبة scriv للغة APL. كلمات عربية للغة APL تلف حزمة scriv.",
+ "entry": "scriv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scriv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scriv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scriv"
 }
