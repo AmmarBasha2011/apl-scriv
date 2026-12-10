@@ -3,7 +3,7 @@
  "package": "scriv",
  "version": "1.0.0",
  "title": "مكتبة scriv للغة APL",
- "description": "مكتبة scriv للغة APL. كلمات عربية للغة APL تلف حزمة scriv.",
+ "description": "إدارة سجلات التغيير بأسماء عربية: التنسيق والإعدادات.",
  "entry": "scriv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
